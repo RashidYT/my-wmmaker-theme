@@ -1,2 +1,3 @@
 # my-wmmaker-theme
-my theme i made specifically for windowmaker
+My Theme I made specifically for windowmaker.
+all you need is git to install it.
